@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vocal Queen TAEYEON</title>
+<link rel="preload" as="image" href="img/cover.jpg">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;color:#2a2730;background:#eee9f6;-webkit-text-size-adjust:100%}
+  .hero{min-height:88svh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:40px 20px;background:#f1eef8 url(img/bg.jpg) center/cover}
+  h1{font-family:"Iowan Old Style","Palatino Linotype",Georgia,"Noto Serif",serif;font-weight:600;font-size:clamp(2.4rem,11vw,4rem);line-height:1.15;text-align:center;letter-spacing:-.02em;margin-bottom:32px}
+
+  /* record sleeve: the right-hand gap is the space the vinyl slides into */
+  .record{position:relative;display:block;width:min(74vw,380px);aspect-ratio:1;margin-right:min(14vw,72px);border:0;background:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
+  .record:focus-visible{outline:3px solid #60447f;outline-offset:6px}
+  .sleeve{position:relative;z-index:1;display:block;width:100%;height:100%;background:#b4a6d2;box-shadow:0 10px 28px rgba(50,35,80,.22)}
+  .disc{position:absolute;top:3%;left:3%;width:94%;height:94%;transform:translateX(9%);transition:transform .7s cubic-bezier(.3,.8,.3,1)}
+  .disc img{display:block;width:100%;height:100%;border-radius:50%;clip-path:circle(49%)}
+  .record.open .disc{transform:translateX(24%)}
+  .record.open .disc img{animation:spin 3s linear infinite}
+  @keyframes spin{to{transform:rotate(1turn)}}
+  .hint{margin-top:22px;color:#55515e;letter-spacing:.05em}
+
+  main{max-width:560px;margin:0 auto;padding:56px 20px 32px}
+  .eyebrow{font-size:.75rem;font-weight:700;letter-spacing:.18em;color:#60447f}
+  h2{font-size:2rem;letter-spacing:-.02em;margin:14px 0 8px}
+  .sub{color:#55515e;margin-bottom:28px}
+  .card{display:flex;align-items:center;gap:16px;padding:20px;margin-bottom:12px;background:#fff;border:1px solid #d5cde6;border-radius:18px;text-decoration:none;color:inherit}
+  .icon{flex:none;width:48px;height:48px;border-radius:50%}
+  .card strong{display:block;font-size:1.15rem}
+  .card span{display:block;font-size:.85rem;color:#55515e;margin-top:3px}
+  .card b{margin-left:auto;color:#60447f;font-size:1.3rem}
+  .social{margin-top:32px;padding-top:28px;border-top:1px solid #d5cde6;text-align:center}
+  .social p{margin-bottom:12px}
+  .social a{display:inline-flex;align-items:center;justify-content:center;width:52px;height:52px;margin:0 4px;color:#60447f}
+  .social svg{width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+  footer{padding:24px 20px;text-align:center;font-size:.78rem;color:#55515e;border-top:1px solid #d5cde6}
+  footer strong{display:block;letter-spacing:.18em;margin-bottom:8px;color:#2a2730}
+
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.disc{transition:none}.record.open .disc img{animation:none}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="spotify" viewBox="0 0 48 48"><circle cx="24" cy="24" r="24" fill="#1ed760"/><path d="M11 18c9-3 19-2 26 2M13 26c7-2 15-1 21 2M15 33c6-1.500 11-1 16 2" fill="none" stroke="#111" stroke-width="3.500" stroke-linecap="round"/></symbol>
+  <symbol id="apple" viewBox="0 0 48 48"><rect width="48" height="48" rx="12" fill="#e8404f"/><path d="M20 33V15l15-3v18" fill="none" stroke="#fff" stroke-width="3"/><ellipse cx="16" cy="33" rx="5" ry="4" fill="#fff"/><ellipse cx="31" cy="30" rx="5" ry="4" fill="#fff"/></symbol>
+  <symbol id="ytm" viewBox="0 0 48 48"><circle cx="24" cy="24" r="24" fill="#e62117"/><circle cx="24" cy="24" r="12" fill="none" stroke="#fff" stroke-width="2"/><path d="M20 17l12 7-12 7z" fill="#fff"/></symbol>
+</svg>
+
+<header class="hero">
+  <h1>Vocal Queen<br>TAEYEON</h1>
+  <button class="record" type="button" aria-label="Press the vinyl to listen">
+    <span class="disc"><img src="img/vinyl.jpg" alt="" width="400" height="400"></span>
+    <img class="sleeve" src="img/cover.jpg" alt="Pastel purple cover artwork with a person and butterflies" width="720" height="720" fetchpriority="high">
+  </button>
+  <p class="hint">Press the vinyl to listen.</p>
+</header>
+
+<main id="listen">
+  <p class="eyebrow">믿고 듣는 태연 | TRUST AND LISTEN</p>
+  <h2>Stream it anywhere</h2>
+  <p class="sub">Choose your preferred platform</p>
+
+  <a class="card" href="https://open.spotify.com/artist/3qNVuliS40BLgXGxhdBdqu?si=FTx_-h_QTVurjAY7khBElQ" target="_blank" rel="noopener">
+    <svg class="icon" aria-hidden="true"><use href="#spotify"/></svg>
+    <div><strong>Spotify</strong><span>Find TAEYEON songs and albums</span></div><b aria-hidden="true">↗</b>
+  </a>
+  <a class="card" href="https://music.apple.com/th/artist/taeyeon/435966642" target="_blank" rel="noopener">
+    <svg class="icon" aria-hidden="true"><use href="#apple"/></svg>
+    <div><strong>Apple Music</strong><span>Explore TAEYEON on Apple Music</span></div><b aria-hidden="true">↗</b>
+  </a>
+  <a class="card" href="https://music.youtube.com/@taeyeonofficial?si=iuq3uzqBfSxCqvk1" target="_blank" rel="noopener">
+    <svg class="icon" aria-hidden="true"><use href="#ytm"/></svg>
+    <div><strong>YouTube Music</strong><span>Explore TAEYEON on YouTube Music</span></div><b aria-hidden="true">↗</b>
+  </a>
+  <nav class="social" aria-label="Follow TAEYEON">
+    <p class="eyebrow">FOLLOW TAEYEON</p>
+    <a href="https://www.instagram.com/taeyeon_ss" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17 7h.01"/></svg></a>
+    <a href="https://x.com/TAEYEONsmtown" target="_blank" rel="noopener" aria-label="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4l14 16M19 4L5 20"/></svg></a>
+    <a href="https://www.youtube.com/@taeyeonofficial" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="M10 9l5 3-5 3z"/></svg></a>
+    <a href="https://www.facebook.com/TAEYEON.smofficial/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.500 4H14a3.500 3.500 0 0 0-3.500 3.500V20M7.500 12h7"/></svg></a>
+  </nav>
+</main>
+
+<footer>
+  <strong>KIM TAEYEON.</strong>
+  A fan-made guide · Not an official artist website
+</footer>
+
+<script>
+  var record = document.querySelector('.record'), timer;
+  record.addEventListener('click', function () {
+    record.classList.add('open');
+    clearTimeout(timer);
+    timer = setTimeout(function () {
+      document.getElementById('listen').scrollIntoView();
+    }, 1100);
+  });
+</script>
+</body>
+</html>
